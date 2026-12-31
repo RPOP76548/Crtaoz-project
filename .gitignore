@@ -1,0 +1,15 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Runtime data
+data/chats.json
+data/users.json
+data/.auth-secret
+data/*.tmp
+
+# Tooling / artifacts
+node_modules/
+screenshots/
+*.log

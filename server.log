@@ -1,0 +1,4 @@
+WeakSpots is running: http://127.0.0.1:3000
+InferHub · model deepseek-v4.1-flash-1214
+Chat storage: local (data/chats.json)
+Sandbox demo target: demo-shop.test (auto-unlocked) · Tier 2 on real domains requires DNS TXT or /.well-known proof
